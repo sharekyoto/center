@@ -131,12 +131,11 @@
   ],
   "stripQueue": [],
   "thDiagDay": "2026-12-25",
-  "xAt": "2026-12-25T09:43:10.383Z",
+  "xAt": "2026-12-25T20:20:57.065Z",
   "pairQueue": [],
-  "almanacDay": "2026-12-25",
+  "almanacDay": "2026-12-26",
   "openCells": [
     "E6"
   ],
-  "relay": {},
-  "xSince": "2134144913575231952"
+  "relay": {}
 }
